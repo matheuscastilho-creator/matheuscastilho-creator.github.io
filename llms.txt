@@ -1,0 +1,14 @@
+# Conversa Simples
+
+> WhatsApp oficial para toda a jornada do cliente: venda, cobrança, pós-venda, relacionamento, retenção e indicação, com IA, automação e implantação feita por especialistas. Plataforma de WhatsApp API Oficial desenvolvida pela DAXX.
+
+- [Planos](https://conversasimples.tech/planos/): planos com plataforma, IA e tarifa da Meta dentro. Mensagem recebida grátis e sem limite.
+- [Plataforma](https://conversasimples.tech/plataforma/)
+- [Soluções por segmento](https://conversasimples.tech/solucoes/)
+- [Pós-venda e retenção](https://conversasimples.tech/pos-venda-e-retencao/)
+- [Conecte a sua IA](https://conversasimples.tech/conecte-sua-ia/)
+- [API oficial do WhatsApp](https://conversasimples.tech/api-oficial/)
+- [Saúde e estética](https://conversasimples.tech/clinicas/)
+- [Case: 313 avaliações marcadas pela IA em 2 dias](https://conversasimples.tech/cases/rede-de-estetica-a-laser/)
+- [Perguntas frequentes](https://conversasimples.tech/faq/)
+- [Contato](https://conversasimples.tech/contato/)

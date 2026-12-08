@@ -1,0 +1,1 @@
+{ "name": "Conversa Simples", "short_name": "Conversa Simples", "icons": [{ "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" }, { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }], "theme_color": "#0A1030", "background_color": "#F6F8FE", "display": "browser" }
